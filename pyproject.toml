@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "passport"
+version = "1.0.0"
+description = "Agent identity, credentials, and reputation system"
+requires-python = ">=3.10"
+dependencies = ["click>=8.1", "fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.27"]
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+[project.scripts]
+passport = "passport.cli:main"
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: passport
+Version: 1.0.0
+Summary: Agent identity, credentials, and reputation system
+Requires-Python: >=3.10
+Requires-Dist: click>=8.1
+Requires-Dist: fastapi>=0.110
+Requires-Dist: httpx>=0.27
+Requires-Dist: uvicorn>=0.27
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"

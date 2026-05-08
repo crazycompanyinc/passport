@@ -1,0 +1,12 @@
+pyproject.toml
+passport/__init__.py
+passport/cli.py
+passport.egg-info/PKG-INFO
+passport.egg-info/SOURCES.txt
+passport.egg-info/dependency_links.txt
+passport.egg-info/entry_points.txt
+passport.egg-info/requires.txt
+passport.egg-info/top_level.txt
+passport/core/__init__.py
+passport/server/__init__.py
+tests/test_passport.py
